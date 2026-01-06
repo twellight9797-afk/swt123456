@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pink Boutique - Management System</title>
+    <style>
+        :root {
+            --primary-pink: #e91e63;
+            --soft-pink: #fce4ec;
+            --dark-blue: #2c3e50;
+            --success-green: #27ae60;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--soft-pink);
+            margin: 0;
+            padding: 10px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(45deg, #f06292, #e91e63);
+            color: white;
+            text-align: center;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Dashboard Section */
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            text-align: center;
+        }
+
+        .card h4 { margin: 0; color: #666; font-size: 14px; }
+        .card h2 { margin: 5px 0; color: var(--dark-blue); font-size: 20px; }
+
+        .profit-card { background: var(--success-green); color: white !important; }
+        .profit-card h4, .profit-card h2 { color: white !important; }
+
+        /* Chart Placeholder */
+        .chart-container {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+            border: 2px dashed #eee;
+        }
+
+        /* Form Section */
+        .form-section {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+
+        .form-section h3 {
+            color: var(--primary-pink);
+            margin-top: 0;
+            border-bottom: 2px solid var(--soft-pink);
+            padding-bottom: 10px;
+        }
+
+        .input-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; color: #555; }
+        
+        input {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .btn-submit {
+            background: var(--primary-pink);
+            color: white;
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn-submit:hover { background: #c2185b; }
+
+        /* Table/List Section */
+        .stock-list {
+            background: white;
+            padding: 15px;
+            border-radius: 15px;
+        }
+
+        .stock-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+
+        .low-stock { color: red; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>🌸 PINK BOUTIQUE v13</h1>
+    </div>
+
+    <div class="dashboard">
+        <div class="card">
+            <h4>ယနေ့အရောင်း</h4>
+            <h2>546,000 Ks</h2>
+        </div>
+        <div class="card profit-card">
+            <h4>ယနေ့အမြတ်</h4>
+            <h2>120,000 Ks</h2>
+        </div>
+    </div>
+
+    <div class="chart-container">
+        [ Chart / Analytics နေရာ ]
+    </div>
+
+    <div class="form-section">
+        <h3>+ စာရင်းအသစ်သွင်းရန်</h3>
+        <div class="input-group">
+            <label>ပစ္စည်းအမည်</label>
+            <input type="text" placeholder="ဥပမာ- ရှပ်အင်္ကျီ">
+        </div>
+        <div class="input-group">
+            <label>ဝယ်ဈေး</label>
+            <input type="number" placeholder="0">
+        </div>
+        <div class="input-group">
+            <label>ရောင်းဈေး</label>
+            <input type="number" placeholder="0">
+        </div>
+        <div class="input-group">
+            <label>အရေအတွက်</label>
+            <input type="number" placeholder="0">
+        </div>
+        <button class="btn-submit">စာရင်းသွင်းမည် ✨</button>
+    </div>
+
+    <div class="stock-list">
+        <h3 style="color: #555;">📦 လက်ကျန်စာရင်း (အကျဉ်း)</h3>
+        <div class="stock-item">
+            <span>ဂါဝန် (Pink)</span>
+            <span class="low-stock">3 ထည်ကျန်</span>
+        </div>
+        <div class="stock-item">
+            <span>တီရှပ် (White)</span>
+            <span>45 ထည်ကျန်</span>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
